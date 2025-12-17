@@ -1,0 +1,10 @@
+[package]
+name = "rust_raytracer"
+version = "0.1.0"
+authors = ["Ardu"]
+edition = "2021"
+
+[dependencies]
+rayon = "1.11.0"
+softbuffer = "0.4.8"
+winit = "0.30.12"
